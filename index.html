@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Resona turns real museum artworks and your own images into sound, spoken descriptions, and tactile reliefs.">
+<meta name="theme-color" content="#f5f1e8">
+<title>Resona — Art for every sense</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#explore">Skip to artwork explorer</a>
+<header class="header wrap">
+ <a class="brand" href="#" aria-label="Resona home"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>resona<span class="dot">.</span></a>
+ <nav aria-label="Main navigation">
+  <a href="#explore">Explore</a><a href="#collection">Collection</a><a href="#studio">Studio</a><a href="#learn">Learn</a>
+ </nav>
+ <button id="contrastBtn" class="btn ghost small" aria-pressed="false">High contrast</button>
+</header>
+
+<main>
+<section class="hero wrap">
+ <div>
+  <p class="eyebrow"><span></span> An open gallery for every sense</p>
+  <h1>Art is more than<br><em>what you see.</em></h1>
+ </div>
+ <div class="hero-side">
+  <p>Listen to a painting. Follow its shapes with sound. Turn its lines into something you can touch. Resona opens the museum to more ways of experiencing and making art.</p>
+  <div class="actions">
+   <label class="btn primary upload" tabindex="0" id="uploadLabel">Bring your own image <span aria-hidden="true">↗</span><input id="upload" type="file" accept="image/png,image/jpeg,image/webp" aria-label="Upload your own image"></label>
+   <span class="muted small-text">Processed privately on your device.</span>
+  </div>
+ </div>
+</section>
+
+<section id="explore" class="wrap section" aria-labelledby="artTitle">
+ <div class="explorer">
+  <div class="exhibit">
+   <div class="exhibit-top">
+    <div class="segmented dark" role="group" aria-label="Artwork view">
+     <button data-view="original" aria-pressed="true">Original</button>
+     <button data-view="contour" aria-pressed="false">Contours</button>
+     <button data-view="relief" aria-pressed="false">3D relief</button>
+     <button data-view="vision" aria-pressed="false">Color access</button>
+    </div>
+    <button id="saveBtn" class="dark-btn" aria-pressed="false">☆ Save</button>
+   </div>
+   <div class="stage">
+    <div id="frame" class="frame">
+     <canvas id="artCanvas" tabindex="0" role="application" aria-roledescription="interactive artwork" aria-label="Artwork explorer" aria-describedby="canvasHelp"></canvas>
+    </div>
+    <div id="reliefStage" class="relief-stage" hidden><canvas id="reliefCanvas" role="img" aria-label="Three-dimensional relief preview of the artwork"></canvas></div>
+   </div>
+   <div id="viewOptions" class="view-options" hidden>
+    <div id="contourOptions" hidden><label>Contour detail <input type="range" id="sensitivity" min="0" max="100" value="45"></label></div>
+    <div id="reliefOptions" hidden><label>Relief depth <input type="range" id="depth" min="2" max="12" step="1" value="6"><output id="depthOut">6 mm</output></label><label>Rotation <input type="range" id="rotation" min="-40" max="40" value="-12"></label></div>
+    <div id="visionOptions" hidden><label>Vision type <select id="visionType"><option value="deuteranopia">Deuteranopia (green)</option><option value="protanopia">Protanopia (red)</option><option value="tritanopia">Tritanopia (blue)</option></select></label><label><select id="visionMode" aria-label="Color access mode"><option value="enhance">Enhance distinguishing colors</option><option value="simulate">Simulate color vision</option></select></label></div>
+   </div>
+   <div class="transport">
+    <button id="playBtn" class="play" aria-label="Play artwork as sound"><span aria-hidden="true">▶</span></button>
+    <div class="transport-info"><div class="transport-line"><strong id="playStatus">Listen to this artwork</strong><span id="timeLabel">0:00</span></div><canvas id="scoreCanvas" aria-label="Musical score generated from the artwork" role="img"></canvas></div>
+    <label class="volume"><span>Volume</span><input id="volume" type="range" min="0" max="100" value="65" aria-label="Volume"></label>
+   </div>
+  </div>
+
+  <aside class="details">
+   <p class="eyebrow" id="artMeta">Loading collection…</p>
+   <h2 id="artTitle">Resona</h2>
+   <p class="artist" id="artArtist"></p>
+   <div class="exploration-card">
+    <div class="card-heading"><h3>Explore by touch or keyboard</h3><span id="cellColor" class="color-chip" aria-hidden="true"></span></div>
+    <p id="cellInfo">Select a point on the artwork.</p>
+    <div class="dpad" role="group" aria-label="Move exploration cursor">
+     <button data-move="up" aria-label="Move up">↑</button>
+     <button data-move="left" aria-label="Move left">←</button>
+     <span id="cellPosition">8 · 4</span>
+     <button data-move="right" aria-label="Move right">→</button>
+     <button data-move="down" aria-label="Move down">↓</button>
+    </div>
+    <p id="canvasHelp" class="help">Focus the artwork and use arrow keys to move. Space plays or stops the music. Enter reads the selected area aloud.</p>
+    <div class="checks">
+     <label><input type="checkbox" id="speakCells"> Speak as I explore</label>
+     <label><input type="checkbox" id="showGrid"> Show grid</label>
+     <label><input type="checkbox" id="showThirds"> Rule of thirds</label>
+    </div>
+   </div>
+   <h3>Colors in this work</h3>
+   <div id="palette" class="palette"></div>
+   <div id="paletteLegend" class="palette-legend"></div>
+   <p id="description" class="description"></p>
+   <div class="actions">
+    <button id="readBtn" class="btn primary">Read description aloud</button>
+    <button id="stopSpeech" class="btn ghost">Stop speaking</button>
+   </div>
+  </aside>
+ </div>
+ <div id="notice" class="notice" role="status" aria-live="polite"></div>
+ <div id="live" class="sr-only" aria-live="polite"></div>
+
+ <div class="lower-grid">
+  <div class="panel">
+   <p class="eyebrow">01 / Translate</p><h3>Shape the sound</h3>
+   <div class="form-grid">
+    <label>Musical scale<select id="scale"><option value="pentatonic">Warm pentatonic</option><option value="minor">Reflective minor</option><option value="japanese">Hirajoshi</option><option value="major">Bright major</option></select></label>
+    <label>Pitch follows<select id="mapping"><option value="position">Height in the image</option><option value="brightness">Brightness of each area</option></select></label>
+    <label>Texture<select id="texture"><option value="rich">Layered — three voices</option><option value="simple">Simple — one melody</option></select></label>
+    <label>Tempo <output id="tempoOut">100 BPM</output><input id="tempo" type="range" min="60" max="160" step="5" value="100"></label>
+   </div>
+   <label class="check"><input type="checkbox" id="bass" checked> Add a soft bass line</label>
+   <p id="mappingHelp" class="help"></p>
+  </div>
+  <div class="panel">
+   <p class="eyebrow">02 / Take it with you</p><h3>Make it tangible</h3>
+   <p class="help">Share the sound, print a tactile relief, or use the contour sheet as a tracing guide.</p>
+   <div class="downloads">
+    <button data-export="wav"><b>Audio</b><span>WAV recording ↓</span></button>
+    <button data-export="midi"><b>Music notes</b><span>MIDI sequence ↓</span></button>
+    <button data-export="stl"><b>Tactile relief</b><span>3D-printable STL ↓</span></button>
+    <button data-export="svg"><b>Contour sheet</b><span>Printable SVG ↓</span></button>
+    <button data-export="png"><b>Current view</b><span>Image PNG ↓</span></button>
+    <button data-export="txt"><b>Description</b><span>Text guide ↓</span></button>
+   </div>
+  </div>
+  <div class="panel museum">
+   <p class="eyebrow">03 / Behind the work</p><h3>From the collection</h3>
+   <p id="medium" class="medium"></p>
+   <p id="curator"></p>
+   <div class="actions"><a id="sourceLink" class="text-link" target="_blank" rel="noopener noreferrer">View museum record ↗</a><button id="shareBtn" class="text-link">Copy link</button></div>
+  </div>
+ </div>
+</section>
+
+<section id="collection" class="wrap section" aria-labelledby="collectionTitle">
+ <div class="section-head">
+  <div><p class="eyebrow">The collection</p><h2 id="collectionTitle">Find another way<br>to experience art.</h2></div>
+  <p>Public-domain paintings and prints from the Cleveland Museum of Art, spanning centuries and cultures. Every work is free to explore under CC0.</p>
+ </div>
+ <div class="filters">
+  <label class="search"><span class="sr-only">Search artworks</span><input id="search" type="search" placeholder="Search by artist, title, culture, or color…"></label>
+  <label><span class="sr-only">Filter by type</span><select id="filter"><option value="all">All works</option><option value="Painting">Paintings</option><option value="Print">Prints</option><option value="saved">Saved works</option></select></label>
+  <label><span class="sr-only">Sort artworks</span><select id="sort"><option value="curated">Featured order</option><option value="similar">Similar to current work</option><option value="oldest">Oldest first</option><option value="bright">Brightest first</option></select></label>
+ </div>
+ <p id="resultCount" class="muted small-text" aria-live="polite"></p>
+ <div id="gallery" class="gallery"></div>
+ <div class="center"><button id="moreBtn" class="btn ghost">Show more artworks</button></div>
+</section>
+
+<section id="studio" class="studio-section">
+ <div class="wrap section">
+  <div class="section-head">
+   <div><p class="eyebrow">The sounding studio</p><h2 id="studioTitle">Make art.<br><em>Hear every stroke.</em></h2></div>
+   <p>Paint with the colors of the selected artwork, or trace its composition. Every stroke plays a note. Use a mouse, a touchscreen, or only your keyboard.</p>
+  </div>
+  <div class="studio">
+   <div class="studio-tools">
+    <h3>Your palette</h3>
+    <div id="studioPalette" class="studio-palette"></div>
+    <label>Custom color<input type="color" id="brushColor" value="#c65332"></label>
+    <label>Brush size <output id="brushOut">24</output><input id="brushSize" type="range" min="4" max="100" value="24"></label>
+    <label>Tool<select id="brushTool"><option value="paint">Paintbrush</option><option value="erase">Eraser</option></select></label>
+    <div class="stack">
+     <button id="studioBlank" class="btn ghost">New blank canvas</button>
+     <button id="studioTrace" class="btn ghost">Start with tracing guide</button>
+     <button id="studioUndo" class="btn ghost">Undo stroke</button>
+    </div>
+   </div>
+   <div class="studio-main">
+    <canvas id="studioCanvas" width="960" height="640" tabindex="0" aria-label="Sounding studio canvas" aria-describedby="studioHelp"></canvas>
+    <div class="studio-bottom"><p id="studioHelp" class="help">Keyboard: arrow keys move, Space or Enter paints one dab. Hold Shift with an arrow key to draw a continuous line.</p><div class="actions"><button id="studioSave" class="btn ghost">Download PNG</button><button id="studioExplore" class="btn primary">Explore my creation ↗</button></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="learn" class="wrap section" aria-labelledby="learnTitle">
+ <div class="section-head">
+  <div><p class="eyebrow">Learn the language</p><h2 id="learnTitle">How an image<br>becomes a sound.</h2></div>
+  <p>The same image and settings always produce the same sound. Learn four simple cues, then try them on any artwork.</p>
+ </div>
+ <div class="lessons">
+  <article><span class="lesson-num">01</span><h3>Left to right</h3><p>Music scans across the image from left to right. With headphones, the sound moves between your ears in the same direction.</p><button class="text-link" data-lesson="0">Hear this cue ↗</button></article>
+  <article><span class="lesson-num">02</span><h3>High and low</h3><p>Areas near the top play higher notes; areas near the bottom play lower ones. Switch to brightness mapping to hear light as high notes instead.</p><button class="text-link" data-lesson="1">Hear this cue ↗</button></article>
+  <article><span class="lesson-num">03</span><h3>Colors as timbres</h3><p>Warm colors sound like soft triangles. Greens and neutral tones are smooth sine waves. Cool blues and purples use a muted square tone. Brighter areas are louder.</p><button class="text-link" data-lesson="2">Hear this cue ↗</button></article>
+  <article><span class="lesson-num">04</span><h3>Lines you can feel</h3><p>Strong changes in brightness become raised edges in the 3D relief. A raised marker in the top-left corner tells you which way is up.</p><a class="text-link" href="#explore" id="goRelief">See the relief ↗</a></article>
+ </div>
+ <div class="quiz panel">
+  <div><p class="eyebrow">Listening practice</p><h3>Where did that note come from?</h3><p>Play a note from a real region of the current artwork, using height to set its pitch. Is the region near the top or the bottom?</p><button id="quizPlay" class="btn primary">Play practice note</button></div>
+  <div class="quiz-answer"><div class="actions"><button class="btn ghost" data-answer="top" disabled>Top</button><button class="btn ghost" data-answer="bottom" disabled>Bottom</button></div><p id="quizResult" aria-live="polite">Start by playing a note.</p></div>
+ </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#">resona<span class="dot">.</span></a><p>Built by Arnav Singh · Team Lumen<br>For InnovArt 2027</p><p>Artwork and metadata: Cleveland Museum of Art, CC0.<br>No account. No tracking. Your uploads stay on your device.</p><a href="https://github.com/code-gamerr/resona" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></footer>
+<noscript><p class="wrap">Resona needs JavaScript to analyze images and generate sound. Please enable JavaScript to use the gallery.</p></noscript>
+</body>
+</html>

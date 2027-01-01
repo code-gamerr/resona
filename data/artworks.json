@@ -1,0 +1,1756 @@
+{
+  "retrieved": "2027-01-01",
+  "source": "https://openaccess-api.clevelandart.org/api/artworks/",
+  "artworks": [
+    {
+      "id": "125249",
+      "title": "The Large Plane Trees (Road Menders at Saint-Rémy)",
+      "artist": "Vincent van Gogh",
+      "date": "1889",
+      "year": 1889,
+      "culture": "Netherlands",
+      "medium": "oil on fabric",
+      "type": "Painting",
+      "description": "Like Two Poplars in the Alpilles near Saint-Rémy (on view nearby), Vincent van Gogh painted this autumnal landscape while living in a psychiatric hospital near Saint-Rémy in southern France where he was treated for severe depression. Understanding that painting from nature eased his symptoms, Van Gogh’s physician permitted the artist to paint landscapes outside. Van Gogh described this painting in a letter to his brother Theo: “The last study I did is a view of the village, where they were at work under some enormous plane trees—repairing the pavements. . . .",
+      "image": "assets/art/125249.jpg",
+      "width": 900,
+      "height": 718,
+      "source": "https://clevelandart.org/art/1947.209",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1947.209/1947.209_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "7e8dbe21b31924d6a2080656b22bac58a8e4e2c0fbddf5b29dadf014b643a6e1",
+      "sourceSha256": "3a9337e095805241fb86be7c6eb9235d69a062d541719f5a74143995e0214042",
+      "palette": [
+        {
+          "hex": "#90896a",
+          "name": "yellow",
+          "share": 0.2938
+        },
+        {
+          "hex": "#6b6857",
+          "name": "gray",
+          "share": 0.2669
+        },
+        {
+          "hex": "#4e4636",
+          "name": "ochre",
+          "share": 0.1682
+        },
+        {
+          "hex": "#896836",
+          "name": "brown",
+          "share": 0.1538
+        },
+        {
+          "hex": "#b1a98a",
+          "name": "yellow",
+          "share": 0.1173
+        }
+      ],
+      "brightness": 0.4541,
+      "contrast": 0.1219,
+      "detail": 0.0686
+    },
+    {
+      "id": "111654",
+      "title": "South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji",
+      "artist": "Katsushika Hokusai",
+      "date": "early 1830s",
+      "year": 1830,
+      "culture": "Japan, Edo period (1615–1868)",
+      "medium": "color woodblock print",
+      "type": "Print",
+      "description": "Mt. Fuji, Japan’s highest mountain, appeared in most Japanese 19th-century travel literature. Maps sometimes showed its location with a Fuji-shaped icon and indicated where travelers could get the best view of it. Between 1829 and 1833, Hokusai created a print series depicting thirty-six views of the mountain, including this one, sometimes known as “Red Fuji.” The season in this scene is a time between late summer and early autumn, when the mountain takes on a reddish hue.",
+      "image": "assets/art/111654.jpg",
+      "width": 900,
+      "height": 617,
+      "source": "https://clevelandart.org/art/1930.189",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1930.189/1930.189_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "1210ce55f3016460510aaab4292a32f76b92e584c202987b05fc7687383215f4",
+      "sourceSha256": "b0f546cc1972fb8e7ef84d21eb7d30805de189297a22a248b1ecaf11c5b5468d",
+      "palette": [
+        {
+          "hex": "#c9c7bc",
+          "name": "gray",
+          "share": 0.2488
+        },
+        {
+          "hex": "#bf9985",
+          "name": "orange",
+          "share": 0.2284
+        },
+        {
+          "hex": "#93a1a3",
+          "name": "gray",
+          "share": 0.2055
+        },
+        {
+          "hex": "#3c4a5f",
+          "name": "blue",
+          "share": 0.188
+        },
+        {
+          "hex": "#6c767c",
+          "name": "gray",
+          "share": 0.1292
+        }
+      ],
+      "brightness": 0.5767,
+      "contrast": 0.1756,
+      "detail": 0.0541
+    },
+    {
+      "id": "136510",
+      "title": "Water Lilies (Agapanthus)",
+      "artist": "Claude Monet",
+      "date": "c. 1915–26",
+      "year": 1915,
+      "culture": "France, late 19th century-early 20th century",
+      "medium": "oil on canvas",
+      "type": "Painting",
+      "description": "A skilled horticulturalist as well as an artist, Claude Monet spent the last 30 years of his life painting the private garden he designed and helped cultivate at his home in Giverny in northern France. The resultant canvases are notable for their varied motifs, formats, and sizes. Monumental in scale, this rendering of his water lily pond focuses on the momentary effects of sunlight as it both penetrates and reflects off its shimmering surface. By zeroing in on the water and omitting its horizon and surrounding banks, Monet infers a limitless expanse—a perception amplified by the painting’s vast horizontal format that fills the viewer’s field of vision.",
+      "image": "assets/art/136510.jpg",
+      "width": 900,
+      "height": 419,
+      "source": "https://clevelandart.org/art/1960.81",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "a842bdaed0a46f06ca6db690417f92eb484c01de72354311058735d8b103184c",
+      "sourceSha256": "4c20ffad9fe2dadf335e825bce3d0983d9b65193fb23097dce659d4505fd8c2b",
+      "palette": [
+        {
+          "hex": "#6b6b71",
+          "name": "gray",
+          "share": 0.3151
+        },
+        {
+          "hex": "#606656",
+          "name": "gray",
+          "share": 0.2858
+        },
+        {
+          "hex": "#7f7a8d",
+          "name": "gray",
+          "share": 0.1917
+        },
+        {
+          "hex": "#434a39",
+          "name": "gray",
+          "share": 0.1287
+        },
+        {
+          "hex": "#a49f9f",
+          "name": "gray",
+          "share": 0.0787
+        }
+      ],
+      "brightness": 0.4241,
+      "contrast": 0.0907,
+      "detail": 0.0285
+    },
+    {
+      "id": "135382",
+      "title": "The Red Kerchief",
+      "artist": "Claude Monet",
+      "date": "c. 1868–73",
+      "year": 1868,
+      "culture": "France",
+      "medium": "oil on fabric",
+      "type": "Painting",
+      "description": "This painting depicts Monet's first wife, Camille, outside on a snowy day passing by the French doors of their home at Argenteuil. Her face is rendered in a radically bold Impressionist technique of mere daubs of paint quickly applied, just as the snow and trees are defined by broad, broken strokes of pure white and green.",
+      "image": "assets/art/135382.jpg",
+      "width": 723,
+      "height": 900,
+      "source": "https://clevelandart.org/art/1958.39",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1958.39/1958.39_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "d5a29911c292c06f1830610c22fb0f55a14f7f3f4bb14964dc8e663ca8f19edd",
+      "sourceSha256": "ac1a6162b5249c1ba985965ada21246bf6370d6dfc0954a551656d0e0529c7e4",
+      "palette": [
+        {
+          "hex": "#464441",
+          "name": "gray",
+          "share": 0.3643
+        },
+        {
+          "hex": "#5e5e59",
+          "name": "gray",
+          "share": 0.2271
+        },
+        {
+          "hex": "#747a7b",
+          "name": "gray",
+          "share": 0.1962
+        },
+        {
+          "hex": "#333434",
+          "name": "gray",
+          "share": 0.1809
+        },
+        {
+          "hex": "#a9b2b5",
+          "name": "gray",
+          "share": 0.0316
+        }
+      ],
+      "brightness": 0.3321,
+      "contrast": 0.117,
+      "detail": 0.038
+    },
+    {
+      "id": "152506",
+      "title": "Poem by Minamoto no Muneyuki from the series One Hundred Poems by One Hundred Poets Explained by the Nurse",
+      "artist": "Katsushika Hokusai",
+      "date": "1835–36",
+      "year": 1835,
+      "culture": "Japan, Edo period (1615–1868)",
+      "medium": "Color woodblock print",
+      "type": "Print",
+      "description": "Katsushika Hokusai designed this print series from the perspective of a confused nurse attempting to illustrate classical poetry but missing the subtle allusions. This interpretation creates what would have been considered a comical disconnect between poem and image. The poem on this print reads as follows: In the mountain village, it is in winter that my loneliness increases most, when I think of how both have dried up, the grasses and people’s visits. —Translation by Joshua Mostow While nobleman Minamoto no Muneyuki (died 939) wrote of dying grasses, the nurse imagines instead a lively scene of hunters warming themselves around a fire.",
+      "image": "assets/art/152506.jpg",
+      "width": 900,
+      "height": 626,
+      "source": "https://clevelandart.org/art/1985.327",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1985.327/1985.327_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "e8411781a024ffa3c0b6dd6381fb296977fb168f79e92d98b610d9043c066f32",
+      "sourceSha256": "54ae20ebfbe31cdf7cb0a9227bde54a223787618a293777c750ff04efb5e9583",
+      "palette": [
+        {
+          "hex": "#a29588",
+          "name": "orange",
+          "share": 0.2871
+        },
+        {
+          "hex": "#d9ccba",
+          "name": "pale orange",
+          "share": 0.2626
+        },
+        {
+          "hex": "#c0b09c",
+          "name": "orange",
+          "share": 0.2077
+        },
+        {
+          "hex": "#4f4a4b",
+          "name": "gray",
+          "share": 0.1235
+        },
+        {
+          "hex": "#7a726b",
+          "name": "gray",
+          "share": 0.1191
+        }
+      ],
+      "brightness": 0.6166,
+      "contrast": 0.1673,
+      "detail": 0.0857
+    },
+    {
+      "id": "126086",
+      "title": "Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō",
+      "artist": "Utagawa Hiroshige",
+      "date": "1833",
+      "year": 1833,
+      "culture": "Japan, Edo period (1615–1868)",
+      "medium": "color woodblock print",
+      "type": "Print",
+      "description": "Utagawa Hiroshige’s design for this print captures the atmospheric qualities of rain and its effects on two groups of travelers. Three printing blocks were required to produce the three shades of gray used to suggest distance in the thickets of bamboo in the background. The publisher’s name, “Takenouchi,” and part of the series title, Fifty-Three Stations , are written on one person’s umbrella. Hiroshige created many different print series on the Tokaidō, a road that ran from Kyoto to Edo (now Tokyo). Shōno was a minor way station along this largely coastal route.",
+      "image": "assets/art/126086.jpg",
+      "width": 900,
+      "height": 601,
+      "source": "https://clevelandart.org/art/1948.306",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1948.306/1948.306_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "a9ea3578fc332b1f64607ac693de25ed47ae617e072a8ded1b711a180afb4488",
+      "sourceSha256": "7c73441354a2c00bbd4eb869819e7cc0d342bdc1bb5dacae95dd60a4bf610802",
+      "palette": [
+        {
+          "hex": "#b1a189",
+          "name": "orange",
+          "share": 0.3064
+        },
+        {
+          "hex": "#82776a",
+          "name": "orange",
+          "share": 0.2925
+        },
+        {
+          "hex": "#d7c4a6",
+          "name": "orange",
+          "share": 0.1847
+        },
+        {
+          "hex": "#54514e",
+          "name": "gray",
+          "share": 0.1748
+        },
+        {
+          "hex": "#f1e7d5",
+          "name": "pale orange",
+          "share": 0.0416
+        }
+      ],
+      "brightness": 0.5713,
+      "contrast": 0.1721,
+      "detail": 0.0583
+    },
+    {
+      "id": "152499",
+      "title": "The Moon-Viewing Promontory, from One Hundred Views of Famous Places in Edo",
+      "artist": "Utagawa Hiroshige",
+      "date": "1857",
+      "year": 1857,
+      "culture": "Japan, Edo period (1615–1868)",
+      "medium": "color woodblock print",
+      "type": "Print",
+      "description": "Here, Utagawa Hiroshige’s design places the viewer by pine trees, peering beyond a doorway at the end of a moon-viewing party. The silhouette of a figure with an elaborate hairstyle is visible through a translucent paper door; only the person’s hem trails into view. Another individual remains seated on the floor in the upper right, near a musical instrument and a tray with blue-and-white ceramics, possibly still admiring the autumn moon over ships in Edo (now Tokyo) Bay.",
+      "image": "assets/art/152499.jpg",
+      "width": 613,
+      "height": 900,
+      "source": "https://clevelandart.org/art/1985.320",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1985.320/1985.320_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "0f6745fb788e300e58fe040256e8f7d2cbf10d25b99affef7a2fd4afbb31c906",
+      "sourceSha256": "9330ce9c099a78d892c638ddc0dcf3194f94805c01b77d271b04feeacadd0042",
+      "palette": [
+        {
+          "hex": "#7b9371",
+          "name": "green",
+          "share": 0.248
+        },
+        {
+          "hex": "#917364",
+          "name": "orange",
+          "share": 0.2422
+        },
+        {
+          "hex": "#d2c8b8",
+          "name": "pale orange",
+          "share": 0.2017
+        },
+        {
+          "hex": "#4c4c4c",
+          "name": "gray",
+          "share": 0.1742
+        },
+        {
+          "hex": "#ab9b8c",
+          "name": "orange",
+          "share": 0.1339
+        }
+      ],
+      "brightness": 0.5443,
+      "contrast": 0.1644,
+      "detail": 0.0679
+    },
+    {
+      "id": "128072",
+      "title": "Reading",
+      "artist": "Berthe Morisot",
+      "date": "1873",
+      "year": 1873,
+      "culture": "France",
+      "medium": "oil on canvas",
+      "type": "Painting",
+      "description": "Morisot’s sister, Edma, posed for this painting of a woman seated on her shawl in a field, her eyes on the pages of a book, with a parasol and fan discarded on the grass. Her white dress reflects the light and shadows of the outdoor setting; its delicate floral pattern echoes the meadow’s wildflowers. X-ray examination reveals that Morisot revised Edma’s eyes, which previously looked directly at the beholder, in a manner more typical of Manet’s figures (see The Railway on view in this gallery). Whereas women in Manet’s paintings often return the viewer’s look, Morisot’s figures are usually absorbed in tasks or private reflection.",
+      "image": "assets/art/128072.jpg",
+      "width": 900,
+      "height": 575,
+      "source": "https://clevelandart.org/art/1950.89",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1950.89/1950.89_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "63a8102745239f248bb256d555bde36778b15c1b54c8cc5e6fc70033c0c35dc1",
+      "sourceSha256": "e44e765ffa5354edebe3d8518494bd4780f0fc69c0bf360faca7be2bc4a6acd5",
+      "palette": [
+        {
+          "hex": "#435b42",
+          "name": "green",
+          "share": 0.4315
+        },
+        {
+          "hex": "#5f6e56",
+          "name": "green",
+          "share": 0.1859
+        },
+        {
+          "hex": "#84876f",
+          "name": "yellow",
+          "share": 0.1427
+        },
+        {
+          "hex": "#bebebb",
+          "name": "gray",
+          "share": 0.1352
+        },
+        {
+          "hex": "#a3a093",
+          "name": "gray",
+          "share": 0.1047
+        }
+      ],
+      "brightness": 0.4587,
+      "contrast": 0.1536,
+      "detail": 0.0339
+    },
+    {
+      "id": "135336",
+      "title": "Berthe Morisot with a Muff",
+      "artist": "Édouard Manet",
+      "date": "c. 1871–72",
+      "year": 1871,
+      "culture": "France",
+      "medium": "oil on canvas",
+      "type": "Painting",
+      "description": "This painting depicts Impressionist painter Berthe Morisot, who met Édouard Manet in Paris in 1868. The portrait vibrates with vitality. Morisot wears a coat and stylish hat from which wisps of her dark hair escape. Manet’s broad brushstrokes and the painting’s unfinished quality, particularly in the lower portion of the composition, evoke the sketchy quality of Morisot’s own paintings, likely Manet’s nod to his subject’s identity as an artist. Between 1868 and 1874, Manet made 10 portraits of Morisot. Initially colleagues and friends, they became family in December 1874 when Morisot married Manet’s younger brother, Eugène.",
+      "image": "assets/art/135336.jpg",
+      "width": 726,
+      "height": 900,
+      "source": "https://clevelandart.org/art/1958.34",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "cd3676bc7b20c6fe8a93f04b3eedcf1b05f9f96121dbe9cbf194ecbbf80da860",
+      "sourceSha256": "a7b656149585a4186136ae8373861080f43369a190c3456c50f0e5239c535387",
+      "palette": [
+        {
+          "hex": "#3a2918",
+          "name": "brown",
+          "share": 0.5011
+        },
+        {
+          "hex": "#4c3a21",
+          "name": "brown",
+          "share": 0.2052
+        },
+        {
+          "hex": "#201914",
+          "name": "near-black",
+          "share": 0.1484
+        },
+        {
+          "hex": "#6c5a3e",
+          "name": "brown",
+          "share": 0.0917
+        },
+        {
+          "hex": "#967f5b",
+          "name": "orange",
+          "share": 0.0536
+        }
+      ],
+      "brightness": 0.2088,
+      "contrast": 0.1007,
+      "detail": 0.0354
+    },
+    {
+      "id": "121035",
+      "title": "In the Omnibus",
+      "artist": "Mary Cassatt",
+      "date": "1890–91",
+      "year": 1890,
+      "culture": "France",
+      "medium": "color drypoint and aquatint",
+      "type": "Print",
+      "description": "This print belongs to a series of color etchings created by Mary Cassatt between 1890 and 1891. Each was influenced by the artist's study of Japanese woodblock prints, especially in their use of flat planes of color and domestic subject matter. In the scene depicted here, a middle-class woman accompanies her nursemaid and child on errands throughout Paris. The group rides in an omnibus, a form of public transportation where different genders and classes could intermingle. While the nanny's attention stays focused on her young charge, the female subject appears distracted, gazing toward the world beyond.",
+      "image": "assets/art/121035.jpg",
+      "width": 666,
+      "height": 900,
+      "source": "https://clevelandart.org/art/1941.71",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1941.71/1941.71_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "5b82d264052a45ec4039bf44d42ad965d4f69629d54b12352b354727f5326034",
+      "sourceSha256": "d06a154db82c5754b416190a8d2c919987277dd763c1978e5793b0fbcd7960c3",
+      "palette": [
+        {
+          "hex": "#dad3c6",
+          "name": "gray",
+          "share": 0.3521
+        },
+        {
+          "hex": "#c1b5a1",
+          "name": "orange",
+          "share": 0.2503
+        },
+        {
+          "hex": "#8b8272",
+          "name": "orange",
+          "share": 0.1832
+        },
+        {
+          "hex": "#a89377",
+          "name": "orange",
+          "share": 0.1476
+        },
+        {
+          "hex": "#5c615c",
+          "name": "gray",
+          "share": 0.0668
+        }
+      ],
+      "brightness": 0.6758,
+      "contrast": 0.1476,
+      "detail": 0.0338
+    },
+    {
+      "id": "111371",
+      "title": "Mary Cassatt at the Louvre: The Paintings Gallery",
+      "artist": "Edgar Degas",
+      "date": "1879–80",
+      "year": 1879,
+      "culture": "France",
+      "medium": "etching, softground etching, and aquatint",
+      "type": "Print",
+      "description": "Cassatt said that she posed for Degas \"only once in a while when he finds the movement difficult and the model cannot seem to get his idea.\" In fact, she modeled for her friend on numerous occasions beginning in 1879 for a pastel titled At the Louvre , upon which Degas based this etching. Here, Degas showed Cassatt and her sister Lydia in Paris's Musée du Louvre, both involved in studying the paintings on view. Created at a time when women were less frequently seen alone in pub spaces, the image suggests the young women's independence and confidence.",
+      "image": "assets/art/111371.jpg",
+      "width": 445,
+      "height": 893,
+      "source": "https://clevelandart.org/art/1929.876",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1929.876/1929.876_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "a12f50af4020c5be16813bbbaae34d899c704d1ac69ad45a79e65f29a988a6b9",
+      "sourceSha256": "03ee2f63f27352fe139becf018193903cd78c1923543d6640580cb9e3adf76ae",
+      "palette": [
+        {
+          "hex": "#f1e4d5",
+          "name": "pale orange",
+          "share": 0.2823
+        },
+        {
+          "hex": "#978c81",
+          "name": "gray",
+          "share": 0.2146
+        },
+        {
+          "hex": "#3d3834",
+          "name": "gray",
+          "share": 0.1887
+        },
+        {
+          "hex": "#726961",
+          "name": "gray",
+          "share": 0.1604
+        },
+        {
+          "hex": "#bbafa3",
+          "name": "orange",
+          "share": 0.154
+        }
+      ],
+      "brightness": 0.5889,
+      "contrast": 0.2469,
+      "detail": 0.0672
+    },
+    {
+      "id": "128392",
+      "title": "Edge of the Woods Near L'Hermitage, Pontoise",
+      "artist": "Camille Pissarro",
+      "date": "1879",
+      "year": 1879,
+      "culture": "France",
+      "medium": "oil on fabric",
+      "type": "Painting",
+      "description": "Born to a French-Jewish family on St. Thomas island in the Caribbean, Pissarro painted this monumental landscape when he was desperately poor and struggling to sell his paintings. It depicts a man slumbering in the sun-dappled backwoods of the Hermitage, a rural village near Pontoise, where the artist had been living since 1872. Restricting his palette to pure hues, Pissarro applied brushstrokes in systematic diagonal patterns, producing an effect that he likened to knitting. This canvas was included in the fourth Impressionist exhibition of 1879.",
+      "image": "assets/art/128392.jpg",
+      "width": 900,
+      "height": 690,
+      "source": "https://clevelandart.org/art/1951.356",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1951.356/1951.356_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "c4543bdbd72005bf5059b2afa40f8aedcd24b44da1bc9fd3bda5b47f012f4d64",
+      "sourceSha256": "8523ded8b988852fcb25e5b723af374730b6133875582f20615cb0cbd3674db6",
+      "palette": [
+        {
+          "hex": "#3c563d",
+          "name": "green",
+          "share": 0.3464
+        },
+        {
+          "hex": "#4e6448",
+          "name": "green",
+          "share": 0.2664
+        },
+        {
+          "hex": "#2b4533",
+          "name": "dark green",
+          "share": 0.2376
+        },
+        {
+          "hex": "#61765a",
+          "name": "green",
+          "share": 0.1314
+        },
+        {
+          "hex": "#819482",
+          "name": "gray",
+          "share": 0.0182
+        }
+      ],
+      "brightness": 0.3296,
+      "contrast": 0.0729,
+      "detail": 0.0388
+    },
+    {
+      "id": "74228",
+      "title": "Fishmarket",
+      "artist": "Camille Pissarro",
+      "date": "1902",
+      "year": 1902,
+      "culture": "France, 20th century",
+      "medium": "oil on canvas",
+      "type": "Painting",
+      "description": "This impressive view of a bustling fish market belongs to a series of paintings that Pissarro made during the summer of 1902 depicting the harbor at Dieppe. Borrowing from the Impressionist method of portraying a modern city from a high vantage point, he enlivened the scene with rich, vibrant colors applied with energetic, broken brushstrokes. Ever concerned with the fleeting effects of atmosphere, Pissarro painted the interpenetration of industrial steam with the clouds in the brilliant, sunlit sky.",
+      "image": "assets/art/74228.jpg",
+      "width": 900,
+      "height": 721,
+      "source": "https://clevelandart.org/art/2020.113",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/2020.113/2020.113_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "2425f47952af498d909ad0b1b236b21a510acac6d4fff754c3cec593517f0558",
+      "sourceSha256": "3316b9abdc2fb10d8946832187ac9c267f4c058ac8ca46e828cea5df8844f5ec",
+      "palette": [
+        {
+          "hex": "#bdc3bf",
+          "name": "gray",
+          "share": 0.3371
+        },
+        {
+          "hex": "#7d6a5d",
+          "name": "orange",
+          "share": 0.2007
+        },
+        {
+          "hex": "#9a8774",
+          "name": "orange",
+          "share": 0.2001
+        },
+        {
+          "hex": "#afa698",
+          "name": "orange",
+          "share": 0.1527
+        },
+        {
+          "hex": "#594c44",
+          "name": "gray",
+          "share": 0.1094
+        }
+      ],
+      "brightness": 0.5827,
+      "contrast": 0.1607,
+      "detail": 0.0455
+    },
+    {
+      "id": "136154",
+      "title": "Evening, Melancholy I",
+      "artist": "Edvard Munch",
+      "date": "1896",
+      "year": 1896,
+      "culture": "Norway",
+      "medium": "Hand-colored woodcut",
+      "type": "Print",
+      "description": "Evening, Melancholy I depicts the jilted, tormented art critic Jappe Nilssen, Munch's friend, on the shore of Åsgårdstrand, a fishing village south of Oslo. Munch chose heavily grained blocks of wood, allowing the pattern of the board to add texture to the scene, and he exploited the handmade aspect of the technique by carving blocks crudely. He also experimented so that each impression is unique, using black ink on the woodblock and watercolor and gouache to color the sheet extensively. An example of how method can reinforce meaning, the simplified shapes, flattened space, and dark hues create a visual correspondence to the figure's deep depression.",
+      "image": "assets/art/136154.jpg",
+      "width": 1030,
+      "height": 893,
+      "source": "https://clevelandart.org/art/1959.82",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1959.82/1959.82_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "76c729e33e84b2f3e309b2e5ed6fcce32cb78e8fb66d39519e4f5de59368d537",
+      "sourceSha256": "0f270896884486493db306d979912b0761e37c5a33ebbeb3583e3197dfec6553",
+      "palette": [
+        {
+          "hex": "#393740",
+          "name": "gray",
+          "share": 0.3863
+        },
+        {
+          "hex": "#5d514d",
+          "name": "gray",
+          "share": 0.2918
+        },
+        {
+          "hex": "#b8a78e",
+          "name": "orange",
+          "share": 0.1334
+        },
+        {
+          "hex": "#7e7465",
+          "name": "orange",
+          "share": 0.1243
+        },
+        {
+          "hex": "#eee4d0",
+          "name": "pale yellow",
+          "share": 0.0642
+        }
+      ],
+      "brightness": 0.3836,
+      "contrast": 0.2015,
+      "detail": 0.0685
+    },
+    {
+      "id": "136760",
+      "title": "Saint-Mammès, Loing Canal",
+      "artist": "Alfred Sisley",
+      "date": "1885",
+      "year": 1885,
+      "culture": "France",
+      "medium": "oil on fabric",
+      "type": "Painting",
+      "description": "The small town of Saint-Mammès is located about forty miles south of Paris, where the Seine and Loing rivers are joined by a canal. Alfred Sisley was fond of the area and often painted there in the 1880s, undoubtedly attracted by the low rents, since his poverty had become chronic in the wake of the bankruptcy and death of his father. Sisley rendered this view of the Saint-Mammès-Loring canal with a classic Impressionist technique, using pure color and soft, flickering brushwork that dissolves forms into a haze of optical sensations approximating the effect of brilliant, outdoor light.",
+      "image": "assets/art/136760.jpg",
+      "width": 750,
+      "height": 627,
+      "source": "https://clevelandart.org/art/1961.262",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1961.262/1961.262_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "6c9c1d432b765d76d1901fb53320070212a812a7204b0dd220e415dfabf105d7",
+      "sourceSha256": "9c40161e0afefdf08400ce93e763382540c91fb37c17d41336e8e0fbed2130ef",
+      "palette": [
+        {
+          "hex": "#afb3ad",
+          "name": "gray",
+          "share": 0.3985
+        },
+        {
+          "hex": "#9da4a2",
+          "name": "gray",
+          "share": 0.2461
+        },
+        {
+          "hex": "#938c7d",
+          "name": "gray",
+          "share": 0.1787
+        },
+        {
+          "hex": "#77756a",
+          "name": "gray",
+          "share": 0.1383
+        },
+        {
+          "hex": "#51504d",
+          "name": "gray",
+          "share": 0.0383
+        }
+      ],
+      "brightness": 0.6079,
+      "contrast": 0.1057,
+      "detail": 0.0326
+    },
+    {
+      "id": "121175",
+      "title": "The River Bank or Geese",
+      "artist": "Alfred Sisley",
+      "date": "1897",
+      "year": 1897,
+      "culture": "France",
+      "medium": "lithograph",
+      "type": "Print",
+      "description": "",
+      "image": "assets/art/121175.jpg",
+      "width": 1100,
+      "height": 752,
+      "source": "https://clevelandart.org/art/1942.1053",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1942.1053/1942.1053_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "7dd0dc5e50a4a422f125330cf2be7f1c53878270a9fc55b940f0af4a4bef60bf",
+      "sourceSha256": "eed98268064c6a4b7ffd6d57cb1d21a937901afe76663cb256fbfdddace77875",
+      "palette": [
+        {
+          "hex": "#80877e",
+          "name": "gray",
+          "share": 0.3117
+        },
+        {
+          "hex": "#a8aaa4",
+          "name": "gray",
+          "share": 0.3016
+        },
+        {
+          "hex": "#6d736b",
+          "name": "gray",
+          "share": 0.212
+        },
+        {
+          "hex": "#565349",
+          "name": "gray",
+          "share": 0.0929
+        },
+        {
+          "hex": "#efeee4",
+          "name": "off-white",
+          "share": 0.0817
+        }
+      ],
+      "brightness": 0.563,
+      "contrast": 0.1555,
+      "detail": 0.0545
+    },
+    {
+      "id": "115405",
+      "title": "The Pigeon Tower at Bellevue",
+      "artist": "Paul Cezanne",
+      "date": "1890",
+      "year": 1890,
+      "culture": "France",
+      "medium": "oil on fabric",
+      "type": "Painting",
+      "description": "Paul Cezanne painted this composition in three horizontal planes: the azure blue of the sky; the luminous white of the tower and the farmyard buildings; and the burnt-orange shade of the foreground earth, whose color is indicative of the iron-rich soil of Provence. The shimmering greens of Cezanne’s favorite cypress and olive trees are interspersed across the middle ground. The composition is pared down to its essentials, devoid of extraneous detail; it exemplifies his ambition “to make something solid and enduring, like the art in museums.”",
+      "image": "assets/art/115405.jpg",
+      "width": 900,
+      "height": 723,
+      "source": "https://clevelandart.org/art/1936.19",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "0ca2e5f5dab69665e54267894ff2bc9f024f47384c9a93e7898143a4eabf02bb",
+      "sourceSha256": "7068049d30d2563263dfdd52a4a08b796e4feb9dc4eee2cab423f13da6d31743",
+      "palette": [
+        {
+          "hex": "#5f90a1",
+          "name": "teal",
+          "share": 0.3837
+        },
+        {
+          "hex": "#be9563",
+          "name": "orange",
+          "share": 0.2118
+        },
+        {
+          "hex": "#587968",
+          "name": "green",
+          "share": 0.1708
+        },
+        {
+          "hex": "#3a5b50",
+          "name": "green",
+          "share": 0.1246
+        },
+        {
+          "hex": "#819278",
+          "name": "green",
+          "share": 0.1092
+        }
+      ],
+      "brightness": 0.5071,
+      "contrast": 0.0946,
+      "detail": 0.0316
+    },
+    {
+      "id": "108800",
+      "title": "Paul Cézanne",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "c. 1902",
+      "year": 1897,
+      "culture": "France",
+      "medium": "lithograph",
+      "type": "Print",
+      "description": "",
+      "image": "assets/art/108800.jpg",
+      "width": 701,
+      "height": 893,
+      "source": "https://clevelandart.org/art/1926.48",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1926.48/1926.48_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "7df48788d4acaa35345ac7573da4f26189e4a554446f07fabb9e5a6dd0cf6242",
+      "sourceSha256": "1d19ee1beba3ab6d6c1d724906a8a686f285def3e331fa62b3cddf6f1add34b9",
+      "palette": [
+        {
+          "hex": "#e5dece",
+          "name": "pale yellow",
+          "share": 0.6496
+        },
+        {
+          "hex": "#4c4b46",
+          "name": "gray",
+          "share": 0.1101
+        },
+        {
+          "hex": "#706d62",
+          "name": "gray",
+          "share": 0.0974
+        },
+        {
+          "hex": "#969082",
+          "name": "gray",
+          "share": 0.0722
+        },
+        {
+          "hex": "#c3bcac",
+          "name": "yellow",
+          "share": 0.0706
+        }
+      ],
+      "brightness": 0.7343,
+      "contrast": 0.2141,
+      "detail": 0.0376
+    },
+    {
+      "id": "93234",
+      "title": "On the Beach, No. 3",
+      "artist": "Maurice Prendergast",
+      "date": "c. 1915–18",
+      "year": 1915,
+      "culture": "United States",
+      "medium": "oil on canvas",
+      "type": "Painting",
+      "description": "Prendergast developed a distinctive painting style featuring rounded patches of thickly applied color. Like many of his works, On the Beach, No. 3 visually approximates a densely woven tapestry.",
+      "image": "assets/art/93234.jpg",
+      "width": 900,
+      "height": 683,
+      "source": "https://clevelandart.org/art/1926.1653",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "076691f17e3a5d247357cf255cbf3028b1c92e2d3f8cc98f4d68b959aee161dd",
+      "sourceSha256": "f0c8c47277f6336c0f9d0e72baa224f25b1d76edeacb74dcebacbb3eba581a35",
+      "palette": [
+        {
+          "hex": "#747258",
+          "name": "ochre",
+          "share": 0.2906
+        },
+        {
+          "hex": "#907f5f",
+          "name": "orange",
+          "share": 0.1936
+        },
+        {
+          "hex": "#61584a",
+          "name": "gray",
+          "share": 0.1846
+        },
+        {
+          "hex": "#7f8b76",
+          "name": "gray",
+          "share": 0.1752
+        },
+        {
+          "hex": "#9e9e83",
+          "name": "yellow",
+          "share": 0.156
+        }
+      ],
+      "brightness": 0.4785,
+      "contrast": 0.0894,
+      "detail": 0.0654
+    },
+    {
+      "id": "131761",
+      "title": "Bastille Day",
+      "artist": "Maurice Prendergast",
+      "date": "1892",
+      "year": 1892,
+      "culture": "America",
+      "medium": "color monotype",
+      "type": "Print",
+      "description": "Maurice Prendergast began to make monotypes in the early 1890s while living in Paris, where he was influenced by Edgar Degas's use of the technique. Prendergast focused on scenes from daily life, such as this depiction of crowds filling the streets of the French capital on the country's national holiday. He used layers of blue and black ink to evoke the shadowy tones of nighttime and orbs of bright pink to suggest the artificial light of lanterns illuminating the boulevards.",
+      "image": "assets/art/131761.jpg",
+      "width": 688,
+      "height": 900,
+      "source": "https://clevelandart.org/art/1954.337",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1954.337/1954.337_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "143c2f619b5ecf5bd830a64068de0c7c906f7b2f0b519450a3346b6816cd1657",
+      "sourceSha256": "048b28963f87158ac161bf4feb1dc79c5821eaed3bb344956dce693fb37dfd62",
+      "palette": [
+        {
+          "hex": "#454f49",
+          "name": "gray",
+          "share": 0.3567
+        },
+        {
+          "hex": "#646756",
+          "name": "gray",
+          "share": 0.2878
+        },
+        {
+          "hex": "#868570",
+          "name": "gray",
+          "share": 0.1851
+        },
+        {
+          "hex": "#bbad93",
+          "name": "orange",
+          "share": 0.0871
+        },
+        {
+          "hex": "#f5e5cf",
+          "name": "pale orange",
+          "share": 0.0833
+        }
+      ],
+      "brightness": 0.4518,
+      "contrast": 0.1817,
+      "detail": 0.0744
+    },
+    {
+      "id": "160947",
+      "title": "Herdboys and Buffalo in Landscape",
+      "artist": "Guo Min",
+      "date": "1200s",
+      "year": 1250,
+      "culture": "China, Qixian, Yuan dynasty (1271-1368)",
+      "medium": "Hanging scroll; ink on silk",
+      "type": "Painting",
+      "description": "Herdboys tend their buffalo in a bucolic landscape by a winding stream. Guo Min emphasizes the massive forms and mighty power of the animals, transforming them into forces of nature. The poem on this scroll reads: \"The bulls are engaging in fighting, Cautiously, each seeks to overcome the other. The herdboy calmly stands by. Untying his belt, he silently watches.\"",
+      "image": "assets/art/160947.jpg",
+      "width": 551,
+      "height": 893,
+      "source": "https://clevelandart.org/art/1999.216.1",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1999.216.1/1999.216.1_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "f04f43cc1862a883aabc55bd5c220012c1c111a089f7c47800d9a7d46c97e679",
+      "sourceSha256": "576826c2d5a1be855c8bc3c39ba61f2444873c5368fd74b87da77d5a4877bb2b",
+      "palette": [
+        {
+          "hex": "#66523d",
+          "name": "brown",
+          "share": 0.4405
+        },
+        {
+          "hex": "#5d4b3a",
+          "name": "brown",
+          "share": 0.4083
+        },
+        {
+          "hex": "#4a4035",
+          "name": "gray",
+          "share": 0.0919
+        },
+        {
+          "hex": "#9a7c59",
+          "name": "orange",
+          "share": 0.0337
+        },
+        {
+          "hex": "#cdaf89",
+          "name": "orange",
+          "share": 0.0255
+        }
+      ],
+      "brightness": 0.3295,
+      "contrast": 0.0739,
+      "detail": 0.0253
+    },
+    {
+      "id": "160948",
+      "title": "Herdboys and Buffalo in Landscape",
+      "artist": "Guo Min",
+      "date": "1200s",
+      "year": 1250,
+      "culture": "China, Qixian, Yuan dynasty (1271-1368)",
+      "medium": "Hanging scroll; ink on silk",
+      "type": "Painting",
+      "description": "Herdboys tend their buffalo in a bucolic landscape by a winding stream. Guo Min emphasizes the massive forms and mighty power of the animals, transforming them into forces of nature. The poem on this scroll reads: \"Together, they wade through the middle of the stream, Mindless of perils in the journey. The grass grows tall in the village ahead, While the mist and rain spread far and wide.\"",
+      "image": "assets/art/160948.jpg",
+      "width": 568,
+      "height": 900,
+      "source": "https://clevelandart.org/art/1999.216.2",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1999.216.2/1999.216.2_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "5ebb04e0f94469aaedc68e6c43e85d1dfab7d6a243fda17907bce36ec9aad06f",
+      "sourceSha256": "bec23c0d038d598dee9a749f91bb6cc3c685d82c540f81d9eff6d9511e33131d",
+      "palette": [
+        {
+          "hex": "#594c3b",
+          "name": "brown",
+          "share": 0.4097
+        },
+        {
+          "hex": "#64533f",
+          "name": "brown",
+          "share": 0.3418
+        },
+        {
+          "hex": "#4a4236",
+          "name": "gray",
+          "share": 0.1804
+        },
+        {
+          "hex": "#c5aa85",
+          "name": "orange",
+          "share": 0.0418
+        },
+        {
+          "hex": "#8f7453",
+          "name": "orange",
+          "share": 0.0263
+        }
+      ],
+      "brightness": 0.3265,
+      "contrast": 0.0827,
+      "detail": 0.0232
+    },
+    {
+      "id": "121188",
+      "title": "Romaine Lacaux",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1864",
+      "year": 1864,
+      "culture": "France",
+      "medium": "oil on fabric",
+      "type": "Painting",
+      "description": "This painting may be Renoir's earliest signed canvas. Its sensitive display of color and light communicates an ideal of delicate, youthful beauty. The luminous tones of the background drapery and of the child's white blouse result from the artist's careful observation of reflected light and color on translucent materials. The delicate nuances of color, particularly in the young girl's face, reveal Renoir's previous training as a decorator of porcelain. He painted this portrait, commissioned by the vacationing Lacaux family, during his stay at an artist's colony in the village of Barbizon, near Paris.",
+      "image": "assets/art/121188.jpg",
+      "width": 716,
+      "height": 900,
+      "source": "https://clevelandart.org/art/1942.1065",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1942.1065/1942.1065_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "792c9e6d8cd019624ef5e2ce764a0007ad49fc478607e1736975ce356a673b0c",
+      "sourceSha256": "ec4f6d5cf25f2a5706ccbc0668f400536cccb8f74f8dd7682da5768a4d04c2e8",
+      "palette": [
+        {
+          "hex": "#8f8e8a",
+          "name": "gray",
+          "share": 0.2826
+        },
+        {
+          "hex": "#564f45",
+          "name": "gray",
+          "share": 0.2234
+        },
+        {
+          "hex": "#737169",
+          "name": "gray",
+          "share": 0.2212
+        },
+        {
+          "hex": "#32271e",
+          "name": "gray",
+          "share": 0.1483
+        },
+        {
+          "hex": "#bebfb9",
+          "name": "gray",
+          "share": 0.1245
+        }
+      ],
+      "brightness": 0.4418,
+      "contrast": 0.1811,
+      "detail": 0.046
+    },
+    {
+      "id": "128364",
+      "title": "Young Woman Arranging Her Earring",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1905",
+      "year": 1905,
+      "culture": "France, 20th century",
+      "medium": "oil on fabric",
+      "type": "Painting",
+      "description": "During his later years, Pierre-Auguste Renoir moved away from pure Impressionism toward a classicizing style featuring strong, monumental figures of substantial weight and volume. This depiction of a woman arranging her earrings, a superb example of that trend in the artist's late work, may have been inspired by one of the figures in Eugène Delacroix’s Women of Algiers in their Apartment (Musée du Louvre, Paris).",
+      "image": "assets/art/128364.jpg",
+      "width": 748,
+      "height": 900,
+      "source": "https://clevelandart.org/art/1951.324",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1951.324/1951.324_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "bb7d75b11f3c3fe1d8352b532cacf8dd2b0369a792d683bdd7e935020c3902bb",
+      "sourceSha256": "92038263b9322973bb10ea79cd1b2516c25d0bd345c4abeb4536a81994442c5d",
+      "palette": [
+        {
+          "hex": "#998272",
+          "name": "orange",
+          "share": 0.3064
+        },
+        {
+          "hex": "#826655",
+          "name": "orange",
+          "share": 0.2771
+        },
+        {
+          "hex": "#6e452f",
+          "name": "brown",
+          "share": 0.1887
+        },
+        {
+          "hex": "#4b534e",
+          "name": "gray",
+          "share": 0.1188
+        },
+        {
+          "hex": "#39332a",
+          "name": "gray",
+          "share": 0.1089
+        }
+      ],
+      "brightness": 0.3932,
+      "contrast": 0.1147,
+      "detail": 0.0318
+    },
+    {
+      "id": "122351",
+      "title": "The Burning of the Houses of Lords and Commons, 16 October 1834",
+      "artist": "Joseph Mallord William Turner",
+      "date": "1835",
+      "year": 1835,
+      "culture": "England, 19th century",
+      "medium": "oil on canvas",
+      "type": "Painting",
+      "description": "Fire consumed London’s famous Houses of Parliament on the night of October 16, 1834, and people gathered along the banks of the river Thames to gaze in awe at the horrifying spectacle. Initially, a low tide made it difficult to pump water to land and hampered steamers towing firefighting equipment along the river. The blaze burned uncontrollably for hours. J. M. W. Turner records the struggle as the boats in the lower-right corner head toward the flames. Although Turner based the painting on an actual event, he magnified the height of the flames, using the disaster as the starting point to express man’s helplessness when confronted with the destructive powers of nature.",
+      "image": "assets/art/122351.jpg",
+      "width": 900,
+      "height": 668,
+      "source": "https://clevelandart.org/art/1942.647",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1942.647/1942.647_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "a604a11685bd9e089e75223fcd01449d22158a0705ec2e8545b2e9aba47331df",
+      "sourceSha256": "b6c4edc0e515208c1e353863544647da76478212bcc1eaf1831acb5280728f00",
+      "palette": [
+        {
+          "hex": "#6a644f",
+          "name": "ochre",
+          "share": 0.3063
+        },
+        {
+          "hex": "#8a7d60",
+          "name": "yellow",
+          "share": 0.2793
+        },
+        {
+          "hex": "#b99a64",
+          "name": "orange",
+          "share": 0.143
+        },
+        {
+          "hex": "#976634",
+          "name": "brown",
+          "share": 0.1392
+        },
+        {
+          "hex": "#43351e",
+          "name": "brown",
+          "share": 0.1322
+        }
+      ],
+      "brightness": 0.4334,
+      "contrast": 0.1202,
+      "detail": 0.0251
+    },
+    {
+      "id": "95263",
+      "title": "Queen Mab's Cave",
+      "artist": "Joseph Mallord William Turner",
+      "date": "after 1846",
+      "year": 1846,
+      "culture": "England, 19th century",
+      "medium": "oil on fabric",
+      "type": "Painting",
+      "description": "This work is a reduced copy of a painting first exhibited by Turner at the British Institution in 1846 that passed, with the rest of his immense bequest to the nation, into the collections of the National Gallery and finally, in 1954, the Tate Gallery. Several lines from Shakespeare's A Midsummer Night's Dream and Turner's manuscript poem \"Fallacies of Hope\" were appended to the title in the British Institution catalogue, but they did little to explicate the nearly unintelligible concoction of fairies and Welsh ruins that make up this composition. Copies of Queen Mab's Cave by anonymous artists are abundant.",
+      "image": "assets/art/95263.jpg",
+      "width": 1087,
+      "height": 893,
+      "source": "https://clevelandart.org/art/1916.1036",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1916.1036/1916.1036_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "fbd63fffa5607379c40f2cda96c0cff12f0197846ac12764191b9fd7766cc8bb",
+      "sourceSha256": "b84e005332288229d808172a7610b501d9977c0b4668e333faea5ff780157223",
+      "palette": [
+        {
+          "hex": "#453724",
+          "name": "brown",
+          "share": 0.2623
+        },
+        {
+          "hex": "#63593c",
+          "name": "ochre",
+          "share": 0.2503
+        },
+        {
+          "hex": "#929983",
+          "name": "gray",
+          "share": 0.1924
+        },
+        {
+          "hex": "#8a7e58",
+          "name": "ochre",
+          "share": 0.1551
+        },
+        {
+          "hex": "#b7b692",
+          "name": "yellow",
+          "share": 0.14
+        }
+      ],
+      "brightness": 0.4338,
+      "contrast": 0.1745,
+      "detail": 0.0314
+    },
+    {
+      "id": "106088",
+      "title": "Early Morning After a Storm at Sea",
+      "artist": "Winslow Homer",
+      "date": "1900–1903",
+      "year": 1900,
+      "culture": "United States",
+      "medium": "oil on canvas",
+      "type": "Painting",
+      "description": "The powerful Atlantic surf pounding against the desolate coast of Prouts Neck, Maine, provided primary subject matter for the dramatic paintings that Homer created during his final decades. This example, which the artist proclaimed as \"the best picture of the sea that I have painted,\" was initially conceived as a watercolor. Undertaking the composition in oil after a lapse of nearly two decades, Homer patiently waited for the appropriate atmospheric conditions, executing the work in four different sessions spread over two years.",
+      "image": "assets/art/106088.jpg",
+      "width": 1100,
+      "height": 664,
+      "source": "https://clevelandart.org/art/1924.195",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1924.195/1924.195_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "0eb567fbf626de49a4c70b523e38d62c7b9b799425ef6d2a3df83adf8b3eab1e",
+      "sourceSha256": "c41b717c23ef7669165a1e4afe9b666517632311f24df31ffa4d47fa264c14e6",
+      "palette": [
+        {
+          "hex": "#858381",
+          "name": "gray",
+          "share": 0.3175
+        },
+        {
+          "hex": "#686b69",
+          "name": "gray",
+          "share": 0.2219
+        },
+        {
+          "hex": "#b7b3af",
+          "name": "gray",
+          "share": 0.2003
+        },
+        {
+          "hex": "#212120",
+          "name": "near-black",
+          "share": 0.1619
+        },
+        {
+          "hex": "#434544",
+          "name": "gray",
+          "share": 0.0984
+        }
+      ],
+      "brightness": 0.4446,
+      "contrast": 0.1902,
+      "detail": 0.0476
+    },
+    {
+      "id": "124040",
+      "title": "The Brierwood Pipe",
+      "artist": "Winslow Homer",
+      "date": "1864",
+      "year": 1864,
+      "culture": "United States",
+      "medium": "oil on canvas",
+      "type": "Painting",
+      "description": "Created during the United States Civil War, Winslow Homer’s painting depicts two volunteers for the Union Army who sport their regiment’s highly colorful uniforms, a design discovered to be impractical due to its ability to be spotted by sharpshooters. Passing idle time in their encampment, one soldier holds a lit pipe and watches his companion whittle a block of wood. The painting shares its title with a contemporary poem, in which a soldier smokes a brierwood pipe and daydreams of the time when the conflict will end so he can return home.",
+      "image": "assets/art/124040.jpg",
+      "width": 791,
+      "height": 893,
+      "source": "https://clevelandart.org/art/1944.524",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1944.524/1944.524_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "808f1d6fd26cb00bf2d66c746756bee3f20b0bebb9e1203aa4857a8b1dcefcac",
+      "sourceSha256": "7658c32e2770f40d5d895850006757f38947adf43f7150ba11e1331043531392",
+      "palette": [
+        {
+          "hex": "#a6bcb7",
+          "name": "gray",
+          "share": 0.3098
+        },
+        {
+          "hex": "#3c3129",
+          "name": "gray",
+          "share": 0.289
+        },
+        {
+          "hex": "#5d4433",
+          "name": "brown",
+          "share": 0.2286
+        },
+        {
+          "hex": "#7f523b",
+          "name": "brown",
+          "share": 0.1308
+        },
+        {
+          "hex": "#a8967c",
+          "name": "orange",
+          "share": 0.0419
+        }
+      ],
+      "brightness": 0.4158,
+      "contrast": 0.2212,
+      "detail": 0.0288
+    },
+    {
+      "id": "135299",
+      "title": "Adeline Ravoux",
+      "artist": "Vincent van Gogh",
+      "date": "1890",
+      "year": 1890,
+      "culture": "Netherlands",
+      "medium": "oil on fabric",
+      "type": "Painting",
+      "description": "In May 1890, Vincent van Gogh arrived in Auvers, a small town north of Paris, where he rented a room at the inn of Arthur Ravoux. This portrait, completed during the last months of the artist’s life, depicts Ravoux’s 13-year-old daughter, Adeline. Van Gogh wrote that rather than photographic resemblance, he wanted his portraits to convey the “impassioned aspects” of contemporary life through the “modern taste for color.”",
+      "image": "assets/art/135299.jpg",
+      "width": 900,
+      "height": 897,
+      "source": "https://clevelandart.org/art/1958.31",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "c82f9dcfc8ebb7f132a6b8a4474eb01155d2129e03a6c2fbcbec3d28b8ae58d3",
+      "sourceSha256": "110aa4e5a76ae0ddcc6d949285ad375021f4006b8919fe516fe605602a328bcd",
+      "palette": [
+        {
+          "hex": "#121112",
+          "name": "near-black",
+          "share": 0.37
+        },
+        {
+          "hex": "#1e3935",
+          "name": "dark teal",
+          "share": 0.1756
+        },
+        {
+          "hex": "#a7a070",
+          "name": "yellow",
+          "share": 0.1518
+        },
+        {
+          "hex": "#5e7153",
+          "name": "green",
+          "share": 0.1514
+        },
+        {
+          "hex": "#7da689",
+          "name": "green",
+          "share": 0.1513
+        }
+      ],
+      "brightness": 0.309,
+      "contrast": 0.2367,
+      "detail": 0.0535
+    },
+    {
+      "id": "170787",
+      "title": "A Mughal courtier",
+      "artist": "Artist not recorded",
+      "date": "c. 1575; border added probably 1700s",
+      "year": 1570,
+      "culture": "Mughal India, court of Akbar (reigned 1556–1605)",
+      "medium": "Gum tempera and gold on paper, mounted with gold-sprinkled borders",
+      "type": "Painting",
+      "description": "This sensitive portrait is among the earliest surviving individual portraits from the Mughal atelier. He remains unidentified by inscription, since such portraits were made for the emperor Akbar who was unable to read. Realism in portraiture developed under Akbar as a means of keeping records of gifts and promotions without written notations. The figure conspicuously grasps the maroon and gold scarf in his left hand, which suggests that it may have been the gift from the emperor that would have occasioned the portrait. The array of blades he carries indicates that he was conscripted into military service at the Mughal court.",
+      "image": "assets/art/170787.jpg",
+      "width": 675,
+      "height": 900,
+      "source": "https://clevelandart.org/art/2013.294",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/2013.294/2013.294_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "509e46efd8b3ab8dcf200aa784e52a428efb1f15417f5de76f54e2118aa186eb",
+      "sourceSha256": "e22a1d1956321a3f590f9219ab262b4c2b73bf02c1abd5df26365ecc8574a2d9",
+      "palette": [
+        {
+          "hex": "#cca773",
+          "name": "orange",
+          "share": 0.4077
+        },
+        {
+          "hex": "#ba9566",
+          "name": "orange",
+          "share": 0.2686
+        },
+        {
+          "hex": "#9b8260",
+          "name": "orange",
+          "share": 0.1198
+        },
+        {
+          "hex": "#826b4b",
+          "name": "brown",
+          "share": 0.1146
+        },
+        {
+          "hex": "#cabca2",
+          "name": "orange",
+          "share": 0.0894
+        }
+      ],
+      "brightness": 0.6135,
+      "contrast": 0.0918,
+      "detail": 0.0406
+    },
+    {
+      "id": "170878",
+      "title": "Posthumous portrait of the Mughal emperor Muhammad Shah (reigned 1719–1748) holding a falcon (recto)",
+      "artist": "Muhammad Rizavi Hindi",
+      "date": "1764",
+      "year": 1764,
+      "culture": "Mughal India, probably Uttar Pradesh, Lucknow",
+      "medium": "Gum tempera, ink, and gold on paper",
+      "type": "Painting",
+      "description": "The artist used the carpet, the floor cushion, and the halo to indicate the royal status of the seated figure. He has turned the picture plane into the space of a window, over the sill of which a golden carpet ornamented with a field of lilies marks his location for outsiders. His signature in Persian, the Mughal lingua franca, interrupts the fringed border. Painted after the emperor’s death and the dissolution of much of the Mughal court, this refined portrait pays tribute to the wealth and power of the imperial past.",
+      "image": "assets/art/170878.jpg",
+      "width": 657,
+      "height": 900,
+      "source": "https://clevelandart.org/art/2013.347.a",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/2013.347.a/2013.347.a_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "4e2c03d504d50f5c5e0283d1c38e6c3864841c14b84f6791ec119470a84b6678",
+      "sourceSha256": "190a7ea096780010ac1cfe538e7da26485cf2fd868d4016c30b6f212686eff0a",
+      "palette": [
+        {
+          "hex": "#ba8d52",
+          "name": "orange",
+          "share": 0.3325
+        },
+        {
+          "hex": "#37302e",
+          "name": "gray",
+          "share": 0.2399
+        },
+        {
+          "hex": "#78732b",
+          "name": "ochre",
+          "share": 0.1773
+        },
+        {
+          "hex": "#695952",
+          "name": "brown",
+          "share": 0.13
+        },
+        {
+          "hex": "#a9a29d",
+          "name": "gray",
+          "share": 0.1203
+        }
+      ],
+      "brightness": 0.4383,
+      "contrast": 0.1683,
+      "detail": 0.0496
+    },
+    {
+      "id": "153736",
+      "title": "Winter and Summer Flowers",
+      "artist": "Kaihō Yūshō",
+      "date": "c. 1600",
+      "year": 1595,
+      "culture": "Japan, Momoyama period (1573–1615)",
+      "medium": "One of a pair of six-panel folding screens; ink, color, and gold on paper",
+      "type": "Painting",
+      "description": "White camellias bloom behind a large pine in the right screen and blue morning glories creep through bamboo in the left screen of this composition. The mountains and bridge suggest a continuous landscape, but the paintings actually juxtapose flowers of winter and summer, with time progressing from right to left. Kaihō Yūshō painted similar landscapes for Zen temples in Kyoto.",
+      "image": "assets/art/153736.jpg",
+      "width": 900,
+      "height": 416,
+      "source": "https://clevelandart.org/art/1987.40.1",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1987.40.1/1987.40.1_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "7f11a1279ed56c50f1ca2d07372b2ee662e9fc3094f2cbe423693e27beac4f4f",
+      "sourceSha256": "a98044c8603952190b6f86d19be602f12231151b16127808a442ecba81a26a7a",
+      "palette": [
+        {
+          "hex": "#a88b61",
+          "name": "orange",
+          "share": 0.365
+        },
+        {
+          "hex": "#8e7450",
+          "name": "orange",
+          "share": 0.2486
+        },
+        {
+          "hex": "#b9a07b",
+          "name": "orange",
+          "share": 0.2222
+        },
+        {
+          "hex": "#695841",
+          "name": "brown",
+          "share": 0.1122
+        },
+        {
+          "hex": "#211e1d",
+          "name": "near-black",
+          "share": 0.052
+        }
+      ],
+      "brightness": 0.507,
+      "contrast": 0.1279,
+      "detail": 0.0394
+    },
+    {
+      "id": "153737",
+      "title": "Winter and Summer Flowers",
+      "artist": "Kaihō Yūshō",
+      "date": "c. 1600",
+      "year": 1595,
+      "culture": "Japan, Momoyama period (1573–1615)",
+      "medium": "One of a pair of six-panel folding screens; ink, color, and gold on paper",
+      "type": "Painting",
+      "description": "White camellias bloom behind a large pine in the right screen and blue morning glories creep through bamboo in the left screen of this composition. The mountains and bridge suggest a continuous landscape, but the paintings actually juxtapose flowers of winter and summer, with time progressing from right to left. Kaihō Yūshō painted similar landscapes for Zen temples in Kyoto.",
+      "image": "assets/art/153737.jpg",
+      "width": 900,
+      "height": 417,
+      "source": "https://clevelandart.org/art/1987.40.2",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1987.40.2/1987.40.2_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "f623df8099975cc9f31e7d5675c3a6a08536d36931fc705f5bcb29544b8200ba",
+      "sourceSha256": "66f5d5fafb7458a0f187907c5030fc9f1002b73a1282d32f2e0a23cd6bee18c1",
+      "palette": [
+        {
+          "hex": "#a78a61",
+          "name": "orange",
+          "share": 0.3676
+        },
+        {
+          "hex": "#b49b76",
+          "name": "orange",
+          "share": 0.2965
+        },
+        {
+          "hex": "#927953",
+          "name": "orange",
+          "share": 0.194
+        },
+        {
+          "hex": "#675640",
+          "name": "brown",
+          "share": 0.0906
+        },
+        {
+          "hex": "#201e1d",
+          "name": "near-black",
+          "share": 0.0512
+        }
+      ],
+      "brightness": 0.5178,
+      "contrast": 0.1232,
+      "detail": 0.039
+    },
+    {
+      "id": "135420",
+      "title": "Morning Glory with Black",
+      "artist": "Georgia O'Keeffe",
+      "date": "1926",
+      "year": 1926,
+      "culture": "United States",
+      "medium": "oil on canvas",
+      "type": "Painting",
+      "description": "O'Keeffe is best known for close-up flower subjects whose magnified forms fill the entire space of each canvas. Likely inspired by similar compositions in modern photography, these images are not only celebrations of nature, but also striking essays in abstract design. Although many critics interpreted O'Keeffe's flower paintings as reflections of femininity in general and female sexuality in particular, the artist strongly opposed such readings.",
+      "image": "assets/art/135420.jpg",
+      "width": 749,
+      "height": 900,
+      "source": "https://clevelandart.org/art/1958.42",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1958.42/1958.42_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "757ab4ccb5da258250264eec71f9c1c0547539e58e22e3a46b219d132dbc01ee",
+      "sourceSha256": "aeee47ee345dd24d434ebf275e56b732536dd5297fdba8dd0ca284e57b3c618b",
+      "palette": [
+        {
+          "hex": "#d7d9d6",
+          "name": "gray",
+          "share": 0.3827
+        },
+        {
+          "hex": "#c4c9c8",
+          "name": "gray",
+          "share": 0.3359
+        },
+        {
+          "hex": "#b2b9b7",
+          "name": "gray",
+          "share": 0.1696
+        },
+        {
+          "hex": "#1e1e1f",
+          "name": "near-black",
+          "share": 0.0916
+        },
+        {
+          "hex": "#5d636a",
+          "name": "gray",
+          "share": 0.0202
+        }
+      ],
+      "brightness": 0.7286,
+      "contrast": 0.2098,
+      "detail": 0.0266
+    },
+    {
+      "id": "172784",
+      "title": "White Flower",
+      "artist": "Georgia O'Keeffe",
+      "date": "1929",
+      "year": 1929,
+      "culture": "United States",
+      "medium": "oil on canvas",
+      "type": "Painting",
+      "description": "O’Keeffe is best known for close-up flower subjects whose magnified forms fill the entire space of each canvas. Likely inspired by similar compositions in modern photography, these images are not only celebrations of natural forms, but also striking essays in abstract design. Although many critics interpreted O’Keeffe’s flower paintings as reflections of femininity in general and female sexuality in particular, the artist strongly opposed such readings.",
+      "image": "assets/art/172784.jpg",
+      "width": 750,
+      "height": 625,
+      "source": "https://clevelandart.org/art/1930.2162",
+      "imageSource": "https://openaccess-cdn.clevelandart.org/1930.2162/1930.2162_web.jpg",
+      "license": "CC0 1.0",
+      "museum": "Cleveland Museum of Art",
+      "sha256": "374db7dcb4779dbe3a4831e99cc3ccb65e689b42e000a19f7c0f504defc28f08",
+      "sourceSha256": "a5746af33e1f44b0c14cf76a9a3378034f70cf5fe581d6fba78023a11fdaa2b6",
+      "palette": [
+        {
+          "hex": "#ddded1",
+          "name": "gray",
+          "share": 0.578
+        },
+        {
+          "hex": "#c2cbbc",
+          "name": "gray",
+          "share": 0.297
+        },
+        {
+          "hex": "#d6dc8f",
+          "name": "yellow",
+          "share": 0.0609
+        },
+        {
+          "hex": "#7a9f94",
+          "name": "green",
+          "share": 0.0378
+        },
+        {
+          "hex": "#c1b049",
+          "name": "yellow",
+          "share": 0.0264
+        }
+      ],
+      "brightness": 0.8244,
+      "contrast": 0.0729,
+      "detail": 0.0241
+    }
+  ]
+}
